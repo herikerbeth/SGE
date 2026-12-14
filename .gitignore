@@ -1,0 +1,30 @@
+# Ambientes e credenciais
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# PHP
+vendor/
+
+# IDEs e Sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
