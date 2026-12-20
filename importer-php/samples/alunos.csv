@@ -1,0 +1,6 @@
+nome_completo,cpf,email,telefone,data_nascimento
+Mariana Costa,00000000191,mariana.costa@exemplo.com,98999990001,2000-05-14
+Carlos Eduardo Lima,000.000.002-72,carlos.lima@exemplo.com,98999990002,1999-11-23
+Mariana Duplicada,00000000191,dup@exemplo.com,,
+João CPF Inválido,11111111111,joao@exemplo.com,,
+Ana E-mail Inválido,00000000353,email-invalido,,
